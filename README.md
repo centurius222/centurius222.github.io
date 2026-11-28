@@ -4,7 +4,7 @@ Try it: **https://centurius222.github.io/**
 
 This is the real web page of the DeLongezzi espresso machine firmware, running with a made-up
 machine inside your browser. The heater warms up, a shot follows the selected profile and lands
-in Shot History, and the 32 custom themes with their brew-button videos work (Manual tab).
+in Shot History, and the 66 custom themes with their brew-button videos work (Manual tab).
 
 Nothing is saved and nothing is sent anywhere. A reload starts over.
 
