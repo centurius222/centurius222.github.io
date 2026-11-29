@@ -1,0 +1,1 @@
+import{u as t}from"./Dq-cdxOL.js";import{P as e}from"./AlDh9oI8.js";function s({className:r="",style:o}){return t("div",{"aria-hidden":"true",className:`shimmer${r?` ${r}`:""}`,style:o})}s.propTypes={className:e.string,style:e.object};export{s as S};
