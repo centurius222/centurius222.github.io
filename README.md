@@ -2,7 +2,7 @@
 
 Try it: **https://centurius222.github.io/**
 
-This is the real web page of the DeLongezzi espresso machine firmware (v2.3.5), running with a
+This is the real web page of the DeLongezzi espresso machine firmware (v2.3.6), running with a
 made-up machine inside your browser. The heater warms up, a shot follows the selected profile and
 lands in Shot History, and the 66 custom themes work with their brew-button videos and 8 effects.
 
